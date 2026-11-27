@@ -1,0 +1,30 @@
+# Model weights (>100 MB GitHub file limit)
+final 10 ep 84 estop/model/model.safetensors
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# Forms & college/student documents
+Mini Project Registration_Form Group D16.docx
+Mini Project Registration_Form Group D16.pdf
+Team16_literature_report -updated.docx
+Team16_literature_report -updated.pdf
+Team_16_final_doc.docx
+Team_16_final_doc.pdf
+review-3_team_16\[\[1\].pptx
+mini project research paper.doc
+T16/
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+gradio_cached_examples/
